@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMD Clothing | Acid Wash Graphic Tee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Advertisement Ribbon (Marquee) -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>FLAT 50% OFF &nbsp;&bull;&nbsp; FREE SHIPPING ON ORDERS OVER ₹999 &nbsp;&bull;&nbsp; LIMITED TIME
+                OFFER &nbsp;&bull;&nbsp; FLAT 50% OFF &nbsp;&bull;&nbsp; FREE SHIPPING ON ORDERS OVER ₹999
+                &nbsp;&bull;&nbsp; FLAT 50% OFF</span>
+            <span>FLAT 50% OFF &nbsp;&bull;&nbsp; FREE SHIPPING ON ORDERS OVER ₹999 &nbsp;&bull;&nbsp; LIMITED TIME
+                OFFER &nbsp;&bull;&nbsp; FLAT 50% OFF &nbsp;&bull;&nbsp; FREE SHIPPING ON ORDERS OVER ₹999
+                &nbsp;&bull;&nbsp; FLAT 50% OFF</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <button class="icon-btn"><i class="fas fa-bars"></i></button>
+            <div class="logo">DMD<br><span>CLOTHING</span></div>
+            <div class="nav-icons">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="far fa-heart"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container product-page">
+        <!-- Gallery Section -->
+        <section class="gallery-section">
+            <div class="thumbnails">
+                <img src="images/tshirt_side.jpg" alt="Side" class="thumb active" onclick="changeImage(this)">
+                <img src="images/tshirt_detail.jpg" alt="Detail" class="thumb" onclick="changeImage(this)">
+                <img src="images/tshirt_back.jpg" alt="Back" class="thumb" onclick="changeImage(this)">
+                <img src="images/tshirt_front.jpg" alt="Front" class="thumb" onclick="changeImage(this)">
+            </div>
+            <div class="main-image-container">
+                <img src="images/tshirt_side.jpg" id="main-image" alt="Acid Wash Graphic Tee">
+                <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+
+                <div class="sales-badge">
+                    <span class="stars">★★★★★</span>
+                    500+ Units Sold
+                </div>
+
+                <!-- Feature Overlays REMOVED -->
+            </div>
+        </section>
+
+        <!-- Product Info Section -->
+        <section class="product-info">
+            <div class="breadcrumbs">Home / MEN'S CLOTHING / STREETWEAR / ACID WASH COLLECTION / Graphic Tee...</div>
+
+            <h1 class="product-title">Acid Wash Graphic Tee | Butterfly Print | Oversized Fit | Black</h1>
+            <p class="sku">SKU: DMD-0099 <i class="far fa-heart wishlist-inline"></i></p>
+
+            <div class="price-container">
+                <span class="current-price">₹999</span>
+                <span class="original-price">₹1,999</span>
+                <span class="discount-tag">50% OFF</span>
+            </div>
+
+            <div class="selectors">
+                <div class="size-selector">
+                    <label>SIZE: <span id="selected-size">M</span></label>
+                    <div class="sizes">
+                        <button class="size-btn">S</button>
+                        <button class="size-btn selected">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn crossed">XXL</button>
+                    </div>
+                </div>
+
+                <div class="color-selector">
+                    <label>COLOR: VINTAGE BLACK</label>
+                    <div class="colors">
+                        <div class="color-option-box">
+                            <img src="images/tshirt_detail.jpg" alt="Swatch">
+                            <span>VINTAGE BLACK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quantity-selector">
+                    <label>QUANTITY</label>
+                    <div class="qty-dropdown">
+                        <select id="qty-select">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons-vertical">
+                <button class="btn btn-black-full">BUY NOW - COD</button>
+            </div>
+
+            <!-- Payment Banner -->
+            <div class="payment-banner">
+                <div class="banner-content">
+                    <span class="cashfree-text">Cashfree Payments</span>
+                    <div class="small-icons">
+                        <i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard"></i> <i
+                            class="fas fa-wallet"></i> <i class="fab fa-google-pay"></i> <i
+                            class="fab fa-amazon-pay"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordions -->
+            <div class="accordion-group-simple">
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Key Features <span>▶</span></button>
+                    <div class="content">
+                        <p>100% Cotton, Heavyweight fabric, Acid wash finish, High-quality graphic print.</p>
+                    </div>
+                </div>
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Size Chart <span>▶</span></button>
+                    <div class="content">
+                        <p>Oversized fit. S(38), M(40), L(42), XL(44).</p>
+                    </div>
+                </div>
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Shipping Policy <span>▶</span></button>
+                    <div class="content">
+                        <p>Ships within 24 hours. Delivery in 3-5 business days.</p>
+                    </div>
+                </div>
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Return / Exchange Policy <span>▶</span></button>
+                    <div class="content">
+                        <p>7-day easy returns and exchange policy.</p>
+                    </div>
+                </div>
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Vendor's Details <span>▶</span></button>
+                    <div class="content">
+                        <p>Manufactured and Marketed by DMD Clothing Pvt Ltd.</p>
+                    </div>
+                </div>
+                <div class="accordion-item-simple">
+                    <button onclick="toggleAccordion(this)">Description <span>▶</span></button>
+                    <div class="content">
+                        <p>Step up your street style with this premium acid wash graphic tee.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Reviews Section -->
+    <section class="container reviews-section">
+        <h2>Reviews and Ratings</h2>
+        <div class="reviews-header-large">
+            <span class="score">4.8</span>
+            <div class="stars-container"><span class="stars">★★★★★</span></div>
+            <span class="count">Based on 850 reviews</span>
+        </div>
+
+        <div class="reviews-layout">
+            <div class="rating-bars-side">
+                <div class="bar-row-slim"><span>5 ★</span>
+                    <div class="line-bg">
+                        <div class="line-fill" style="width: 85%"></div>
+                    </div> <span>700</span>
+                </div>
+                <div class="bar-row-slim"><span>4 ★</span>
+                    <div class="line-bg">
+                        <div class="line-fill" style="width: 10%"></div>
+                    </div> <span>100</span>
+                </div>
+                <div class="bar-row-slim"><span>3 ★</span>
+                    <div class="line-bg">
+                        <div class="line-fill" style="width: 5%"></div>
+                    </div> <span>50</span>
+                </div>
+                <div class="bar-row-slim"><span>2 ★</span>
+                    <div class="line-bg">
+                        <div class="line-fill" style="width: 0%"></div>
+                    </div> <span>0</span>
+                </div>
+                <div class="bar-row-slim"><span>1 ★</span>
+                    <div class="line-bg">
+                        <div class="line-fill" style="width: 0%"></div>
+                    </div> <span>0</span>
+                </div>
+                <button class="btn btn-outline-wide">Write A Review</button>
+            </div>
+
+            <div class="reviews-list-side">
+                <div class="review-item">
+                    <div class="user-icon">A</div>
+                    <div class="review-content">
+                        <div class="stars">★★★★★</div>
+                        <strong>Arjun K.</strong>
+                        <div class="stars-placeholder">★★★★★</div>
+                        <p>Amazing quality! The print is very high res and the fabric feels premium.</p>
+                    </div>
+                </div>
+                <div class="review-item">
+                    <div class="user-icon">R</div>
+                    <div class="review-content">
+                        <div class="stars">★★★★★</div>
+                        <strong>Rohan</strong>
+                        <div class="stars-placeholder">★★★★★</div>
+                        <p>Perfect oversized fit. Loving the vintage look.</p>
+                    </div>
+                </div>
+                <div class="review-item">
+                    <div class="user-icon">S</div>
+                    <div class="review-content">
+                        <div class="stars">★★★★★</div>
+                        <strong>Sneha</strong>
+                        <div class="stars-placeholder">★★★★★</div>
+                        <p style="font-weight: 600; margin-top: 5px;">Fast Shipping</p>
+                        <p>Got it in 2 days. Looks exactly like the pictures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- You May Also Like (Carousel) -->
+    <section class="container recommendations">
+        <h2>You May Also Like</h2>
+        <div class="rec-carousel-wrapper">
+            <button class="nav-arrow left" onclick="scrollRecs(-1)"><i class="fas fa-chevron-left"></i></button>
+            <div class="rec-grid" id="rec-grid">
+                <!-- Card 1 -->
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/tshirt_front.jpg" alt="Product">
+                        <div class="tags-group">
+                            <div class="tag-discount">50% OFF</div>
+                            <div class="tag-units">500+ Units Sold</div>
+                        </div>
+                        <div class="card-overlay-btn">QUICK VIEW</div>
+                    </div>
+                    <div class="card-details">
+                        <h3>Acid Wash Graphic Tee | Butterfly Print | Oversized Fit | Black</h3>
+                        <div class="rating-row">
+                            <span class="stars-mini">★★★★★</span>
+                            <span class="count-mini">(1950)</span>
+                        </div>
+                        <p class="price-row">₹999 <span class="strike">₹1,999</span></p>
+                        <div class="wishlist-hover"><i class="far fa-heart"></i></div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/tshirt_back.jpg" alt="Product">
+                        <div class="tags-group">
+                            <div class="tag-discount">50% OFF</div>
+                            <div class="tag-units">500+ Units Sold</div>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <h3>Vintage Wash Tee | Streetwear Collection | Heavyweight Cotton</h3>
+                        <div class="rating-row">
+                            <span class="stars-mini">★★★★★</span>
+                            <span class="count-mini">(850)</span>
+                        </div>
+                        <p class="price-row">₹999 <span class="strike">₹1,999</span></p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/tshirt_detail.jpg" alt="Product">
+                        <div class="tags-group">
+                            <div class="tag-discount">40% OFF</div>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <h3>Premium Cotton Tee | Ribbed Neckline | Acid Wash</h3>
+                        <div class="rating-row">
+                            <span class="stars-mini">★★★★☆</span>
+                            <span class="count-mini">(420)</span>
+                        </div>
+                        <p class="price-row">₹899 <span class="strike">₹1,499</span></p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/tshirt_side.jpg" alt="Product">
+                        <div class="tags-group">
+                            <div class="tag-discount">60% OFF</div>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <h3>Graphic Oversized Tee | Urban Style | Charcoal Black</h3>
+                        <div class="rating-row">
+                            <span class="stars-mini">★★★★★</span>
+                            <span class="count-mini">(120)</span>
+                        </div>
+                        <p class="price-row">₹1,099 <span class="strike">₹2,499</span></p>
+                    </div>
+                </div>
+                <!-- Card 5 (New) -->
+                <div class="product-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/tshirt_front.jpg" alt="Product">
+                        <div class="tags-group">
+                            <div class="tag-discount">NEW ARRIVAL</div>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <h3>Streetwear Essentials | Acid Wash | Limited Edition</h3>
+                        <div class="rating-row">
+                            <span class="stars-mini">★★★★★</span>
+                            <span class="count-mini">(45)</span>
+                        </div>
+                        <p class="price-row">₹1,199 <span class="strike">₹1,999</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-top-banner">
+            <div class="brand-desc">
+                <div class="logo-white"
+                    style="background:white; color:black; padding:5px 10px; font-weight:800; font-family:var(--font-heading);">
+                    DMD<br><span style="font-size:0.5rem; letter-spacing:2px; display:block;">CLOTHING</span>
+                </div>
+                <div class="desc-text">
+                    <h3 style="color:white; font-size:1rem; margin-bottom:5px;">About DMD Clothing</h3>
+                    <p style="color:#aaa; font-size:0.8rem; line-height:1.4;">Premium trousers, consciously crafted in
+                        small batches using natural fabrics and meticulous finishing. Slow-fashion ethics, timeless
+                        silhouettes.</p>
+                </div>
+            </div>
+            <a href="#" class="btn-red">Shop Trousers</a>
+        </div>
+
+        <div class="container footer-links">
+            <div class="col">
+                <h4>SHOP</h4>
+                <a href="#">All Trousers</a>
+                <a href="#">Formal</a>
+            </div>
+            <div class="col">
+                <h4>HELP</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Refund Policy</a>
+                <a href="#">Terms & Condition</a>
+            </div>
+            <div class="col">
+                <h4>ABOUT</h4>
+                <a href="#">Our Story</a>
+                <a href="#">Sustainability</a>
+            </div>
+            <div class="col">
+                <h4>CONTACT</h4>
+                <a href="#" class="contact-btn-box"><i class="fas fa-phone-alt"></i> +91-7744844367</a>
+                <a href="#" class="contact-btn-box"><i class="fas fa-envelope"></i> dmdcc.onlinestore@gmail.com</a>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom-bar">
+            <span>&copy; DMD Clothing — Made consciously in India.</span>
+            <div class="pay-icons">
+                <span>UPI</span> <span>Visa</span> <span>MasterCard</span> <span>RuPay</span>
+                <span>Wallets</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
